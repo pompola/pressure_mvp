@@ -1,0 +1,81 @@
+{
+  "дата запуска": "2026-12-14T18:21:33",
+  "отсечка (часов суток D известно)": 10,
+  "обучение до": "2023-06-30",
+  "валидация до": "2023-09-30",
+  "тест до": "2023-12-31",
+  "random_state": 42,
+  "python": "3.13.2",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "scikit-learn": "1.9.1",
+  "время работы, с": 81.2,
+  "выбранные параметры K1": {
+    "КС-15|in": {
+      "loss": "absolute_error",
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50
+    },
+    "КС-15|out": {
+      "loss": "absolute_error",
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50
+    },
+    "КС-16|in": {
+      "loss": "absolute_error",
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50
+    },
+    "КС-16|out": {
+      "loss": "absolute_error",
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50
+    },
+    "КС-17|in": {
+      "max_iter": 400,
+      "learning_rate": 0.03,
+      "max_leaf_nodes": 8,
+      "min_samples_leaf": 100,
+      "l2_regularization": 2.0
+    },
+    "КС-17|out": {
+      "loss": "absolute_error",
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50
+    },
+    "КС-19|in": {
+      "loss": "absolute_error",
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50
+    },
+    "КС-19|out": {
+      "loss": "absolute_error",
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50
+    }
+  },
+  "выбранные alpha K2": {
+    "КС-15|in": 10.0,
+    "КС-15|out": 1.0,
+    "КС-16|in": 1.0,
+    "КС-16|out": 10.0,
+    "КС-17|in": 1.0,
+    "КС-17|out": 10.0,
+    "КС-19|in": 100.0,
+    "КС-19|out": 1.0
+  }
+}

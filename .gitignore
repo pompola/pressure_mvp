@@ -1,0 +1,29 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Секреты и настройки
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# Данные и артефакты
+*.log
+*.csv
+*.pkl
+*.h5
+*.joblib
+models/
+data/raw/
+
+# OS
+.DS_Store
+Thumbs.db
